@@ -28,3 +28,5 @@ Vi använder oss av ett enkelt arbetsflöde när det kommer til GitHub. `GitHub 
 4. Hantera ev. kommentarer från kodgenomgången.
 5. Avsluta din `pull-request` genom att göra en `squash-merge`.
 6. Radera din `feature-branch`
+
+Innan du stänger din user-story helt bör relevant dokumentation finns tillgänglig i vår den Wiki GitHub som hör till repot som du arbetar med. 
