@@ -27,4 +27,4 @@ Vi använder oss av ett enkelt arbetsflöde när det kommer til GitHub. `GitHub 
 3. Skapa en `pull-request` där du beskriver gjorda ändringar, bjud in en kollega för att en kodgenomgång.
 4. Hantera ev. kommentarer från kodgenomgången.
 5. Avsluta din `pull-request` genom att göra en `squash-merge`.
-6. Redare din `feature-branch`
+6. Radera din `feature-branch`
