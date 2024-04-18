@@ -2,7 +2,7 @@
 
 Då noQ har en hög omsättning av deltagare så har vi beslutat att använda en begränsad tech-stack. För front-end använder vi oss av [React](https://github.com/facebook/react) och för back-end använder vi oss av [Python](https://www.python.org/). Om en database behöver användas i någon av våra tjänster så använder vi [PostgreSQL](https://www.postgresql.org/).
 
-Vi förutsätter att alla tjänster som byggs också innehåller stöd för att paketera som en container bild som är kompatibel med Kubernetes.
+Vi förutsätter att alla tjänster som byggs också innehåller stöd för att paketeras som en container bild och som är kompatibel med Kubernetes.
 
 # Infrastruktur
 
