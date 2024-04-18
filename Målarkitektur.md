@@ -16,4 +16,15 @@ När en tjänst ska exponeras för en slutanvändare så behöver följande ha d
 
 - Hur eventuella känsligt data kommer hanteras och sparas över tid.
 - Tjänsten implementerar stöd av säkerhetsåtgärder som HTTPS, användarautentisering och auktorisering samt datakryptering.
-- All källkod som används granskas av GitHub Advanced Security processen innan den publiceras till en produktionmiljö.
+- All källkod som används granskas av GitHub Advanced Security processen innan den publiceras till en produktionsmiljö.
+
+# GitHub
+
+Vi använder oss av ett enkelt arbetsflöde när det kommer til GitHub. `GitHub Flow` finns väl dokumenterat [här](https://docs.github.com/en/get-started/using-github/github-flow). I huvudsak handlar det om:
+
+1. Skapa en `feature-branch` och ge den ett beskrivande namn som tydligt knyter den till den user-story som du arbetar med.
+2. Implementera och testa de ändringar som krävs för att uppfylla acceptanskriterierna.
+3. Skapa en `pull-request` där du beskriver gjorda ändringar, bjud in en kollega för att en kodgenomgång.
+4. Hantera ev. kommentarer från kodgenomgången.
+5. Avsluta din `pull-request` genom att göra en `squash-merge`.
+6. Redare din `feature-branch`
