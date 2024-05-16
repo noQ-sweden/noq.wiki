@@ -1,0 +1,1 @@
+Här dokumenterar vi allt som handlar om kod. För dokumentation om vårt arbetssätt se vår [Playbook](https://docs.google.com/document/d/17LZmzDUgBQ5rqw2-4AefdlqfYGZgLuLt/edit?usp=drive_link&ouid=102102890629094286640&rtpof=true&sd=true).
